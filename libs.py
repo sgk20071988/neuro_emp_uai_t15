@@ -11,6 +11,12 @@ import logging
 
 load_dotenv()
 api_key = os.getenv("OPENAI_API_KEY")
+os.environ["OPENAI_API_KEY"] = api_key
+
+if not api_key:
+    logging.critical("КРИТИЧЕСКАЯ ОШИБКА: Переменная OPENAI_API_KEY не найдена! "
+                     "Проверьте файл .env или настройки docker-compose.yml.")
+    raise ValueError("OPENAI_API_KEY is missing")
 
 async def answer(system,
                  user_query,
@@ -20,7 +26,7 @@ async def answer(system,
     client = AsyncOpenAI(
         api_key=api_key,
         base_url="https://api.proxyapi.ru/v1",
-        timeout=60.0,  
+        timeout=15.0,  
         max_retries=2  
     )
     
@@ -48,7 +54,6 @@ async def answer(system,
             model=model,
             messages=messages,
             temperature=temp,
-            max_tokens=300
         )
         return response.choices[0].message.content
         

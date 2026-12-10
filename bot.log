@@ -338,3 +338,132 @@ openai.APITimeoutError: Request timed out.
 2026-12-10 21:46:40,735 - INFO - Polling stopped for bot @sgk20071988tolkienBot id=9023834037 - 'sgk20071988tolkien'
 2026-12-10 21:46:40,735 - INFO - Polling stopped
 2026-12-10 21:46:40,986 - INFO - Остановка бота...
+2026-12-10 22:09:47,752 - INFO - Запуск бота...
+2026-12-10 22:10:48,393 - INFO - Остановка бота...
+2026-12-10 22:10:51,349 - INFO - Запуск бота...
+2026-12-10 22:11:52,335 - INFO - Остановка бота...
+2026-12-10 22:11:55,323 - INFO - Запуск бота...
+2026-12-10 22:11:55,858 - INFO - Start polling
+2026-12-10 22:11:55,964 - INFO - Run polling for bot @sgk20071988tolkienBot id=9023834037 - 'sgk20071988tolkien'
+2026-12-10 22:12:18,813 - INFO - Очистка истории переписки (1246149642)
+2026-12-10 22:12:19,346 - INFO - Update id=375039612 is handled. Duration 533 ms by bot id=9023834037
+2026-12-10 22:12:31,012 - INFO - handle_dialog() - Запрос от 1246149642: Сколь хоббитов было в братстве кольца?
+2026-12-10 22:13:31,342 - INFO - Retrying request to /chat/completions in 0.421484 seconds
+2026-12-10 22:14:31,774 - INFO - Retrying request to /chat/completions in 0.870716 seconds
+2026-12-10 22:15:32,653 - ERROR - OpenAI API Timeout.
+2026-12-10 22:15:33,265 - INFO - handle_dialog - Ответ: 1246149642 отправлен
+2026-12-10 22:15:33,266 - INFO - Update id=375039613 is handled. Duration 182254 ms by bot id=9023834037
+2026-12-10 22:19:41,144 - WARNING - Received SIGTERM signal
+2026-12-10 22:19:41,145 - INFO - Polling stopped for bot @sgk20071988tolkienBot id=9023834037 - 'sgk20071988tolkien'
+2026-12-10 22:19:41,145 - INFO - Polling stopped
+2026-12-10 22:19:41,396 - INFO - Остановка бота...
+2026-12-10 22:19:45,031 - INFO - Запуск бота...
+2026-12-10 22:19:45,509 - INFO - Start polling
+2026-12-10 22:19:45,631 - INFO - Run polling for bot @sgk20071988tolkienBot id=9023834037 - 'sgk20071988tolkien'
+2026-12-10 22:20:18,471 - INFO - Очистка истории переписки (1246149642)
+2026-12-10 22:20:18,973 - INFO - Update id=375039614 is handled. Duration 501 ms by bot id=9023834037
+2026-12-10 22:20:27,269 - INFO - handle_dialog() - Запрос от 1246149642: кто такой Саруман?
+2026-12-10 22:21:27,446 - INFO - Retrying request to /chat/completions in 0.491419 seconds
+2026-12-10 22:21:46,757 - WARNING - Received SIGTERM signal
+2026-12-10 22:21:46,757 - INFO - Polling stopped for bot @sgk20071988tolkienBot id=9023834037 - 'sgk20071988tolkien'
+2026-12-10 22:21:46,758 - INFO - Polling stopped
+2026-12-10 22:21:47,008 - INFO - Остановка бота...
+2026-12-10 22:21:47,009 - INFO - Update id=375039615 is not handled. Duration 79739 ms by bot id=9023834037
+2026-12-10 22:21:49,909 - INFO - Запуск бота...
+2026-12-10 22:21:50,437 - INFO - Start polling
+2026-12-10 22:21:50,550 - INFO - Run polling for bot @sgk20071988tolkienBot id=9023834037 - 'sgk20071988tolkien'
+2026-12-10 22:23:31,338 - INFO - Очистка истории переписки (1246149642)
+2026-12-10 22:23:31,798 - INFO - Update id=375039616 is handled. Duration 459 ms by bot id=9023834037
+2026-12-10 22:23:40,705 - INFO - handle_dialog() - Запрос от 1246149642: кто такой Саруман?
+2026-12-10 22:23:55,881 - INFO - Retrying request to /chat/completions in 0.470261 seconds
+2026-12-10 22:24:11,359 - INFO - Retrying request to /chat/completions in 0.833808 seconds
+2026-12-10 22:24:27,200 - ERROR - OpenAI API Timeout.
+2026-12-10 22:24:27,863 - INFO - handle_dialog - Ответ: 1246149642 отправлен
+2026-12-10 22:24:27,863 - INFO - Update id=375039617 is handled. Duration 47158 ms by bot id=9023834037
+2026-12-10 22:26:21,155 - WARNING - Received SIGTERM signal
+2026-12-10 22:26:21,155 - INFO - Polling stopped for bot @sgk20071988tolkienBot id=9023834037 - 'sgk20071988tolkien'
+2026-12-10 22:26:21,155 - INFO - Polling stopped
+2026-12-10 22:26:21,406 - INFO - Остановка бота...
+2026-12-10 22:26:24,360 - INFO - Запуск бота...
+2026-12-10 22:26:24,824 - INFO - Start polling
+2026-12-10 22:26:24,933 - INFO - Run polling for bot @sgk20071988tolkienBot id=9023834037 - 'sgk20071988tolkien'
+2026-12-10 22:26:46,093 - INFO - Очистка истории переписки (1246149642)
+2026-12-10 22:26:46,598 - INFO - Update id=375039618 is handled. Duration 505 ms by bot id=9023834037
+2026-12-10 22:26:54,133 - INFO - handle_dialog() - Запрос от 1246149642: кто такой Саруман?
+2026-12-10 22:27:09,302 - INFO - Retrying request to /chat/completions in 0.428192 seconds
+2026-12-10 22:27:24,737 - INFO - Retrying request to /chat/completions in 0.824902 seconds
+2026-12-10 22:27:40,569 - ERROR - OpenAI API Timeout.
+2026-12-10 22:27:41,221 - INFO - handle_dialog - Ответ: 1246149642 отправлен
+2026-12-10 22:27:41,221 - INFO - Update id=375039619 is handled. Duration 47089 ms by bot id=9023834037
+2026-12-10 22:29:38,528 - WARNING - Received SIGTERM signal
+2026-12-10 22:29:38,529 - INFO - Polling stopped for bot @sgk20071988tolkienBot id=9023834037 - 'sgk20071988tolkien'
+2026-12-10 22:29:38,529 - INFO - Polling stopped
+2026-12-10 22:29:38,780 - INFO - Остановка бота...
+2026-12-10 22:29:41,476 - INFO - Запуск бота...
+2026-12-10 22:29:41,954 - INFO - Start polling
+2026-12-10 22:29:42,086 - INFO - Run polling for bot @sgk20071988tolkienBot id=9023834037 - 'sgk20071988tolkien'
+2026-12-10 22:29:49,100 - INFO - Очистка истории переписки (1246149642)
+2026-12-10 22:29:49,569 - INFO - Update id=375039620 is handled. Duration 469 ms by bot id=9023834037
+2026-12-10 22:29:55,262 - INFO - handle_dialog() - Запрос от 1246149642: кто такой Саруман?
+2026-12-10 22:30:10,431 - INFO - Retrying request to /chat/completions in 0.419054 seconds
+2026-12-10 22:30:25,858 - INFO - Retrying request to /chat/completions in 0.778154 seconds
+2026-12-10 22:30:41,650 - ERROR - OpenAI API Timeout.
+2026-12-10 22:30:42,257 - INFO - handle_dialog - Ответ: 1246149642 отправлен
+2026-12-10 22:30:42,257 - INFO - Update id=375039621 is handled. Duration 46995 ms by bot id=9023834037
+2026-12-10 22:31:28,694 - WARNING - Received SIGTERM signal
+2026-12-10 22:31:28,694 - INFO - Polling stopped for bot @sgk20071988tolkienBot id=9023834037 - 'sgk20071988tolkien'
+2026-12-10 22:31:28,694 - INFO - Polling stopped
+2026-12-10 22:31:28,945 - INFO - Остановка бота...
+2026-12-10 22:31:31,754 - INFO - Запуск бота...
+2026-12-10 22:31:32,285 - INFO - Start polling
+2026-12-10 22:31:32,408 - INFO - Run polling for bot @sgk20071988tolkienBot id=9023834037 - 'sgk20071988tolkien'
+2026-12-10 22:31:38,799 - INFO - Очистка истории переписки (1246149642)
+2026-12-10 22:31:39,277 - INFO - Update id=375039622 is handled. Duration 478 ms by bot id=9023834037
+2026-12-10 22:31:45,681 - INFO - handle_dialog() - Запрос от 1246149642: кто такой Саруман?
+2026-12-10 22:32:00,874 - INFO - Retrying request to /chat/completions in 0.388010 seconds
+2026-12-10 22:32:16,269 - INFO - Retrying request to /chat/completions in 0.885152 seconds
+2026-12-10 22:32:32,169 - ERROR - OpenAI API Timeout.
+2026-12-10 22:32:32,800 - INFO - handle_dialog - Ответ: 1246149642 отправлен
+2026-12-10 22:32:32,800 - INFO - Update id=375039623 is handled. Duration 47119 ms by bot id=9023834037
+2026-12-10 22:32:34,687 - INFO - Очистка истории переписки (1246149642)
+2026-12-10 22:32:34,806 - INFO - Update id=375039624 is handled. Duration 118 ms by bot id=9023834037
+2026-12-10 22:32:39,116 - INFO - Очистка истории переписки (1246149642)
+2026-12-10 22:32:39,235 - INFO - Update id=375039625 is handled. Duration 119 ms by bot id=9023834037
+2026-12-10 22:32:40,925 - INFO - Очистка истории переписки (1246149642)
+2026-12-10 22:32:41,045 - INFO - Update id=375039626 is handled. Duration 120 ms by bot id=9023834037
+2026-12-10 22:32:42,124 - INFO - Очистка истории переписки (1246149642)
+2026-12-10 22:32:42,241 - INFO - Update id=375039627 is handled. Duration 117 ms by bot id=9023834037
+2026-12-10 22:32:44,784 - INFO - Очистка истории переписки (1246149642)
+2026-12-10 22:32:44,908 - INFO - Update id=375039628 is handled. Duration 123 ms by bot id=9023834037
+2026-12-10 22:34:50,232 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientOSError: [Errno 104] Connection reset by peer
+2026-12-10 22:34:50,232 - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 9023834037)
+2026-12-10 22:36:01,371 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - Request timeout error
+2026-12-10 22:36:01,371 - WARNING - Sleep for 1.410477 seconds and try again... (tryings = 1, bot id = 9023834037)
+2026-12-10 22:37:02,483 - WARNING - Received SIGTERM signal
+2026-12-10 22:37:02,483 - INFO - Polling stopped for bot @sgk20071988tolkienBot id=9023834037 - 'sgk20071988tolkien'
+2026-12-10 22:37:02,484 - INFO - Polling stopped
+2026-12-10 22:37:02,734 - INFO - Остановка бота...
+2026-12-10 22:37:05,692 - INFO - Запуск бота...
+2026-12-10 22:37:25,528 - INFO - Start polling
+2026-12-10 22:37:25,638 - INFO - Run polling for bot @sgk20071988tolkienBot id=9023834037 - 'sgk20071988tolkien'
+2026-12-10 22:37:43,568 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientOSError: [Errno 104] Connection reset by peer
+2026-12-10 22:37:43,568 - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 9023834037)
+2026-12-10 22:38:33,627 - WARNING - Received SIGTERM signal
+2026-12-10 22:38:33,628 - INFO - Polling stopped for bot @sgk20071988tolkienBot id=9023834037 - 'sgk20071988tolkien'
+2026-12-10 22:38:33,628 - INFO - Polling stopped
+2026-12-10 22:38:33,880 - INFO - Остановка бота...
+2026-12-10 22:38:36,499 - INFO - Запуск бота...
+2026-12-10 22:38:39,078 - INFO - Start polling
+2026-12-10 22:38:39,207 - INFO - Run polling for bot @sgk20071988tolkienBot id=9023834037 - 'sgk20071988tolkien'
+2026-12-10 22:38:39,351 - INFO - Очистка истории переписки (1246149642)
+2026-12-10 22:38:39,352 - INFO - Очистка истории переписки (1246149642)
+2026-12-10 22:38:39,827 - INFO - Update id=375039630 is handled. Duration 475 ms by bot id=9023834037
+2026-12-10 22:38:39,843 - INFO - Update id=375039629 is handled. Duration 492 ms by bot id=9023834037
+2026-12-10 22:38:49,240 - INFO - handle_dialog() - Запрос от 1246149642: Кто ты
+2026-12-10 22:39:04,709 - INFO - Retrying request to /chat/completions in 0.375312 seconds
+2026-12-10 22:39:20,089 - INFO - Retrying request to /chat/completions in 0.906975 seconds
+2026-12-10 22:39:36,002 - ERROR - OpenAI API Timeout.
+2026-12-10 22:39:36,739 - INFO - handle_dialog - Ответ: 1246149642 отправлен
+2026-12-10 22:39:36,739 - INFO - Update id=375039631 is handled. Duration 47499 ms by bot id=9023834037
+2026-12-10 22:39:47,107 - INFO - Очистка истории переписки (1246149642)
+2026-12-10 22:39:47,262 - INFO - Update id=375039632 is handled. Duration 155 ms by bot id=9023834037

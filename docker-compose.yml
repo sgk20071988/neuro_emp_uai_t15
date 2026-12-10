@@ -5,6 +5,8 @@ services:
       dockerfile: Dockerfile # Явно указываем Dockerfile
     image: bot_tolkien:v1
     container_name: bot_tolkien
+    env_file:
+      - .env
     environment:
       - PYTHONUNBUFFERED=1 # Для отображения логов в реальном времени
     volumes:
