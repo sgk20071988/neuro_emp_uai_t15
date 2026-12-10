@@ -320,3 +320,21 @@ openai.APITimeoutError: Request timed out.
 2026-12-10 21:35:56,008 - INFO - Update id=375039608 is handled. Duration 32180 ms by bot id=9023834037
 2026-12-10 21:37:03,417 - INFO - Очистка истории переписки (1246149642) 
 2026-12-10 21:37:03,902 - INFO - Update id=375039609 is handled. Duration 485 ms by bot id=9023834037
+2026-12-10 21:38:57,934 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientOSError: [Errno 104] Connection reset by peer
+2026-12-10 21:38:57,934 - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 9023834037)
+2026-12-10 21:39:11,489 - INFO - Connection established (tryings = 1, bot id = 9023834037)
+2026-12-10 21:41:25,405 - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientOSError: [Errno 104] Connection reset by peer
+2026-12-10 21:41:25,405 - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 9023834037)
+2026-12-10 21:42:34,886 - INFO - Connection established (tryings = 1, bot id = 9023834037)
+2026-12-10 21:42:34,887 - INFO - handle_dialog() - Запрос от 1246149642: кто такой Саруман?
+2026-12-10 21:42:45,217 - INFO - Retrying request to /chat/completions in 0.382447 seconds
+2026-12-10 21:42:55,606 - INFO - Retrying request to /chat/completions in 0.964558 seconds
+2026-12-10 21:43:06,578 - ERROR - OpenAI API Timeout.
+2026-12-10 21:43:07,215 - INFO - handle_dialog - Ответ: 1246149642 отправлен
+2026-12-10 21:43:07,215 - INFO - Update id=375039610 is handled. Duration 32327 ms by bot id=9023834037
+2026-12-10 21:43:14,707 - INFO - Очистка истории переписки (1246149642) 
+2026-12-10 21:43:14,850 - INFO - Update id=375039611 is handled. Duration 143 ms by bot id=9023834037
+2026-12-10 21:46:40,734 - WARNING - Received SIGTERM signal
+2026-12-10 21:46:40,735 - INFO - Polling stopped for bot @sgk20071988tolkienBot id=9023834037 - 'sgk20071988tolkien'
+2026-12-10 21:46:40,735 - INFO - Polling stopped
+2026-12-10 21:46:40,986 - INFO - Остановка бота...
