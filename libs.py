@@ -4,9 +4,9 @@ from langchain_openai import OpenAIEmbeddings
 from langchain.text_splitter import CharacterTextSplitter
 import re
 import requests
-from openai import AsyncOpenAI
+from openai import AsyncOpenAI, APITimeoutError, APIConnectionError, APIError
 from dotenv import load_dotenv
-import os
+import logging
 
 
 load_dotenv()
@@ -19,6 +19,8 @@ async def answer(system,
     client = AsyncOpenAI(
         api_key=api_key,
         base_url="https://api.proxyapi.ru/v1",
+        timeout=10.0,  
+        max_retries=2  
     )
     
     messages = [
@@ -26,11 +28,29 @@ async def answer(system,
         {"role": "user", "content":
          "Ответь на вопрос пользователя как знаток произведений Дж. Р. Р. Толкиена "
          "(«Хоббит», «Властелин колец», «Сильмариллион» и др.).\n"
-         "Ответ должен быть в стихотворной форме (стихи с рифмой и ритмом).\n\n"
+         "Ответ должен быть в стихотворной форме (стихи с рифмой и ритмом).\n"
+         "СТРОГОЕ ОГРАНИЧЕНИЕ ПО ДЛИНЕ: не более 8-12 строк (одна строфа).\n\n"
          f"Вопрос: {user_query}"}
     ]
-    response = await client.chat.completions.create(
-        model=model,
-        messages=messages,
-        temperature=temp)
-    return response.choices[0].message.content
+    
+    try:
+        response = await client.chat.completions.create(
+            model=model,
+            messages=messages,
+            temperature=temp,
+            max_tokens=300  # ~ 12-15 строк на русском
+        )
+        return response.choices[0].message.content
+        
+    except APITimeoutError:
+        logging.error("OpenAI API Timeout.")
+        return "⏳ Прости, путник, магия Средиземья сегодня медлительна. Сервер не успел ответить вовремя."
+    except APIConnectionError:
+        logging.error("OpenAI API Connection Error.")
+        return "🌐 Кажется, голубиная почта не долетает до Средиземья (ошибка сети)."
+    except APIError as e:
+        logging.error(f"OpenAI API Error: {e}")
+        return "🛑 Ох, что-то пошло не так в палантире. Попробуйте позже."
+    except Exception as e:
+        logging.error(f"Неизвестная ошибка: {e}")
+        return "❓ Неведомая сила помешала получить ответ."
