@@ -14,31 +14,41 @@ api_key = os.getenv("OPENAI_API_KEY")
 
 async def answer(system,
                  user_query,
+                 history=None,  # <--- Добавили параметр
                  model='gpt-4o-mini',
                  temp=0.7):
     client = AsyncOpenAI(
         api_key=api_key,
         base_url="https://api.proxyapi.ru/v1",
-        timeout=10.0,  
+        timeout=60.0,  
         max_retries=2  
     )
     
-    messages = [
-        {"role": "system", "content": system},
-        {"role": "user", "content":
-         "Ответь на вопрос пользователя как знаток произведений Дж. Р. Р. Толкиена "
-         "(«Хоббит», «Властелин колец», «Сильмариллион» и др.).\n"
-         "Ответ должен быть в стихотворной форме (стихи с рифмой и ритмом).\n"
-         "СТРОГОЕ ОГРАНИЧЕНИЕ ПО ДЛИНЕ: не более 8-12 строк (одна строфа).\n\n"
-         f"Вопрос: {user_query}"}
-    ]
+    # 1. Системный промпт (задает роль)
+    messages = [{"role": "system", "content": system}]
+    
+    # 2. История диалога (если есть)
+    if history:
+        messages.extend(history)
+        
+    # 3. Текущий запрос
+    messages.append({
+        "role": "user", 
+        "content": (
+            "Ответь на вопрос пользователя как знаток произведений Дж. Р. Р. Толкиена "
+            "(«Хоббит», «Властелин колец», «Сильмариллион» и др.).\n"
+            "Ответ должен быть в стихотворной форме (стихи с рифмой и ритмом).\n"
+            "СТРОГОЕ ОГРАНИЧЕНИЕ ПО ДЛИНЕ: не более 8-12 строк (одна строфа).\n\n"
+            f"Вопрос: {user_query}"
+        )
+    })
     
     try:
         response = await client.chat.completions.create(
             model=model,
             messages=messages,
             temperature=temp,
-            max_tokens=300  # ~ 12-15 строк на русском
+            max_tokens=300
         )
         return response.choices[0].message.content
         
